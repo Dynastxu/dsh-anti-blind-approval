@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> 项目已不再维护
+
 <p align="center">
   <img src="icon.svg" alt="icon" width="30%"> 
 </p>
